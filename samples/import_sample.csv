@@ -1,0 +1,6 @@
+date,type,category,amount,memo,tags
+2024-01-02,income,salary,3000000,1월 월급,
+2024-01-05,expense,rent,150000,관리비,"home,fixed"
+2024-01-10,expense,food,42000,장보기,"meal,mart"
+2024-01-12,expense,transport,13000,버스 충전,
+2024-01-20,expense,shopping,10000,문구류,kids
